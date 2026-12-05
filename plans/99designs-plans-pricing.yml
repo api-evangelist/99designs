@@ -1,0 +1,100 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://99designs.com/pricing
+sources:
+- https://99designs.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Fixed-price design contest packages; prices exclude Sales Tax. Not an API pricing page; tiers are
+  one-time package purchases rather than subscriptions.
+plan_count: 5
+currency: USD
+plans:
+- name: Bronze
+  price_text: US$249
+  price: 249
+  currency: USD
+  period: one-time
+  unit: contest package
+  included_quota: Design concepts (approx.) 30; 100% money-back guarantee; Full copyright ownership
+- name: Silver
+  price_text: US$399
+  price: 399
+  currency: USD
+  period: one-time
+  unit: contest package
+  included_quota: Design concepts (approx.) 60; Mid & Top Level designers only
+- name: Gold
+  price_text: US$799
+  price: 799
+  currency: USD
+  period: one-time
+  unit: contest package
+  included_quota: Design concepts (approx.) 90; Top Level designers only
+- name: Platinum
+  price_text: US$1,050
+  price: 1050
+  currency: USD
+  period: one-time
+  unit: contest package
+  included_quota: Design concepts (approx.) 60; Dedicated manager; Prioritized support
+- name: 99designs Pro
+  price_text: Contact us for a quote
+  period: none
+  included_quota: exclusive on-boarding, designer recruiting and custom privacy tools
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units: []
+  plans:
+  - name: Bronze
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: Silver
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: Gold
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: Platinum
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 99designs Pro
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
